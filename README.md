@@ -190,6 +190,6 @@ DevSecOpsSaaS/
 | **Abdellah El Yazghi** | [@elyazghiabdellah05-code](https://github.com/elyazghiabdellah05-code) |
 | **Achraf Nasser-Eddine** | [@achrafnassereddine](https://github.com/achrafnassereddine) |
 
-Module encadré par M. Nabil El Ouardi.
+Module encadré par Mr. Nabil El Ouardi.
 
 Projet pédagogique. Les identifiants et données d'exemple sont fictifs.
